@@ -1,0 +1,23 @@
+body {
+    margin-top: 1vh;
+    background-color: rgba(185, 166, 104, 0.336);
+}
+
+img{
+    border-radius: 15%;
+}
+a{
+    background-color: rgba(176, 140, 97, 0.358);
+    text-align: center;
+    padding: 10px;
+    border-radius: 35px;
+    text-decoration: none;
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+    border: 2px solid rgb(70, 70, 70);
+    cursor: pointer;
+    text-decoration: none;
+}
+nav{
+    text-align: right; 
+}
